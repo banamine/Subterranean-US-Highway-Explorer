@@ -706,5 +706,89 @@
     ],
     "note": "Explainer on Mount Weather, the Greenbrier, and Cheyenne Mountain. Cites no sources.",
     "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "roswell-watchdocu-premiere",
+    "title": "ROSWELL: THE UNTOLD TRUTH 🌍 Full Exclusive Documentary Premiere 🌍 English HD 2025",
+    "channel": "WATCHDOCU - THE DOCUMENTARY CHANNEL",
+    "url": "https://www.youtube.com/watch?v=j6sXXAwuO-8",
+    "type": "Dramatized (fiction-style)",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Dramatized story of a 30-year reunion of nuclear-unit veterans, with flashbacks. Not evidence.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "roswell-mediatime",
+    "title": "Roswell: The Untold Truth | Full Documentary",
+    "channel": "Mediatime Network",
+    "url": "https://www.youtube.com/watch?v=HXJhPwzuQqs",
+    "type": "Dramatized (per synopsis)",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Synopsis describes a fictional investigator. Treat as dramatization, not record.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "roswell-grapevine",
+    "title": "Full Documentary | Roswell, UFOs & Government Coverups",
+    "channel": "Grapevine Documentaries",
+    "url": "https://www.youtube.com/watch?v=J3qqJyIfSmY",
+    "type": "Researcher / documentary",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Episode that interviews witnesses about the 1947 incident. Check its claims against the records.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "roswell-alien-encounters",
+    "title": "Alien Encounters: Roswell | Alien Spacecraft Crash | Full UFO Documentary | Shocking Testimony",
+    "channel": "Sci-Fi Central",
+    "url": "https://www.youtube.com/watch?v=mFGdLEfx57g",
+    "type": "Believer / creator",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Presents testimony and footage as evidence of a crash. Unsourced in the snippet.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "roswell-secrets-30-years",
+    "title": "Secrets Of Roswell Exposed After 30 Years | Roswell: The Untold Truth | Full Documentary",
+    "channel": "Sci-Fi Central",
+    "url": "https://www.youtube.com/watch?v=NMYtpRZsSSw",
+    "type": "Creator / entertainment",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Same storyline as the 2023 film. Labeled as entertainment.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "roswell-exposed-cover-ups",
+    "title": "Roswell Exposed: Secrets, Wreckage, and Cover-Ups",
+    "channel": "Unreleased Truth | Full Documentary",
+    "url": "https://www.youtube.com/watch?v=nWNckH-WF7M",
+    "type": "Believer / creator",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Claims cover-ups and confessions. Cites no sources in the snippet.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "roswell-full-movie",
+    "title": "FULL MOVIE | Roswell: The Untold Truth (HD)",
+    "channel": "American Movies USA",
+    "url": "https://www.youtube.com/watch?v=4F0IcfAeuKM",
+    "type": "Fiction (film)",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Feature film with the same title. Not evidence.",
+    "checked": "oEmbed 2026-12-22"
   }
 ]
