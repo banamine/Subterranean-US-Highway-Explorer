@@ -418,5 +418,197 @@
     ],
     "note": "Re-upload of a manufacturer's 3D animation by a supplier channel, not the manufacturer's own.",
     "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-bulkloads",
+    "title": "Inside the Underground City Where 700 Trucks Come and Go Every Day",
+    "channel": "BulkLoads",
+    "url": "https://www.youtube.com/watch?v=lBq3fUgubPs",
+    "type": "Full video",
+    "sites": [
+      "freight"
+    ],
+    "note": "Facility tour of an underground storage complex. The operator is spelled differently in the description and the chapter title. Check the name.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-storage-tunnels",
+    "title": "trucking into the under ground storage tunnels",
+    "channel": "Life Behind The Wheel",
+    "url": "https://www.youtube.com/watch?v=qVruO2Dhs1I",
+    "type": "Driver footage",
+    "sites": [
+      "freight"
+    ],
+    "note": "Driver footage in an underground storage tunnel. The channel name differs from the source table.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-limestone-mine",
+    "title": "Underground Limestone Mine Truck Cave Delivery!",
+    "channel": "Adventures With Jeff Martinez",
+    "url": "https://www.youtube.com/watch?v=Jc1BF2aHdSQ",
+    "type": "Driver footage",
+    "sites": [
+      "freight"
+    ],
+    "note": "Dash-camera footage at the Space Center limestone mine, Independence, MO.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-paris-cave",
+    "title": "Truck driver delivers inside of a cave!",
+    "channel": "TheT2Complex",
+    "url": "https://www.youtube.com/watch?v=OSvgVhPy7g8",
+    "type": "Driver footage",
+    "sites": [
+      "freight"
+    ],
+    "note": "Dock delivery in the Paris Brothers caves, Kansas City, MO.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-iron-mountain",
+    "title": "How Iron Mountain protects vital assets 220 feet underground",
+    "channel": "Iron Mountain",
+    "url": "https://www.youtube.com/watch?v=X3GZBd3jjjc",
+    "type": "Official (company)",
+    "sites": [
+      "freight"
+    ],
+    "note": "Company video on a former limestone mine 220 ft underground.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-epiroc-abb",
+    "title": "Boliden, ABB, Epiroc make first battery-electric trolley truck system for underground mining",
+    "channel": "ABB Process Industries",
+    "url": "https://www.youtube.com/watch?v=ydZeadrcI4M",
+    "type": "Official (manufacturer)",
+    "sites": [
+      "freight"
+    ],
+    "note": "Electric trolley haulage with Epiroc MT42 SG, ABB, and Boliden.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-sandvik-swap",
+    "title": "Sandvik TH550B battery swap",
+    "channel": "Sandvik Mining",
+    "url": "https://www.youtube.com/watch?v=JwqAJ-cT19I",
+    "type": "Official (manufacturer)",
+    "sites": [
+      "freight"
+    ],
+    "note": "Battery-swap demonstration of the TH550B electric haul truck.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-cat-underground",
+    "title": "Cat® Underground Trucks",
+    "channel": "Cat Mining",
+    "url": "https://www.youtube.com/watch?v=qGETuBPTMJk",
+    "type": "Official (manufacturer)",
+    "sites": [
+      "freight"
+    ],
+    "note": "Caterpillar underground haul trucks in an Australian mine.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-fox4-paris",
+    "title": "Fox 4 \"All Access KC\" - Paris Brothers",
+    "channel": "Hunt Midwest",
+    "url": "https://www.youtube.com/watch?v=0LgrqVF7qV4",
+    "type": "News (operator re-upload)",
+    "sites": [
+      "freight"
+    ],
+    "note": "FOX 4 segment on SubTropolis / Paris Brothers, re-uploaded by the operator.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-hidden-metropolis",
+    "title": "The Hidden Metropolis Beneath Kansas City",
+    "channel": "Great Big Story",
+    "url": "https://www.youtube.com/watch?v=b1YDufouqbY",
+    "type": "Documentary",
+    "sites": [
+      "freight"
+    ],
+    "note": "Underground business complex in Kansas City. The 1,600-person figure is from 2015 reporting; check current numbers.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-13-mile",
+    "title": "America’s 13-Mile Underground Highway for 18-Wheelers",
+    "channel": "Below The Blueprint",
+    "url": "https://www.youtube.com/watch?v=A91RaR0CJqg",
+    "type": "Documentary / explainer",
+    "sites": [
+      "freight"
+    ],
+    "note": "Explainer on paved roads in a former mine. The 13-mile figure is unverified.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-space-caves-kenworth",
+    "title": "Driving a Truck In The Space Center Caves In Missouri",
+    "channel": "Trucking With Schmidt",
+    "url": "https://www.youtube.com/watch?v=8rATolT4ahM",
+    "type": "Driver footage",
+    "sites": [
+      "freight"
+    ],
+    "note": "Kenworth W900 in the Space Center Caves, Independence, MO.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-subtropolis-2013",
+    "title": "SubTropolis Big Truck",
+    "channel": "SurviveTheTime",
+    "url": "https://www.youtube.com/watch?v=cbBYE_dfLoo",
+    "type": "Driver footage",
+    "sites": [
+      "freight"
+    ],
+    "note": "Footage from 2013. Parking and layout may have changed since.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-warehouse-2008",
+    "title": "Trucking through an Underground Warehouse in Missouri",
+    "channel": "BigRigTravels",
+    "url": "https://www.youtube.com/watch?v=xWXBHdTsAZQ",
+    "type": "Driver footage",
+    "sites": [
+      "freight"
+    ],
+    "note": "Footage from 2008. The facility name is not given in the description.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-short-impossible-entrance",
+    "title": "This Truck Driver Faced an IMPOSSIBLE Tunnel Entrance… His Precision Is Incredible",
+    "channel": "Caught In Providence",
+    "url": "https://www.youtube.com/shorts/7Y7FFY_gLrU",
+    "type": "Short (driver footage)",
+    "sites": [
+      "freight"
+    ],
+    "note": "Tight tunnel entry. The source table gave no channel name.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "freight-short-zero-clearance",
+    "title": "This Truck Entered the Tunnel With Almost ZERO Clearance",
+    "channel": "Frank Caprio",
+    "url": "https://www.youtube.com/shorts/uPgk8n9edMg",
+    "type": "Short (driver footage)",
+    "sites": [
+      "freight"
+    ],
+    "note": "Low-clearance tunnel entry. The source table used a different channel name.",
+    "checked": "oEmbed 2026-12-22"
   }
 ]

@@ -750,7 +750,8 @@ async function loadJSON(path) {
     // Precedents: real deep-tunnel projects that the concept is compared against
     function precedentsHtml() {
       return videoListHtml(VIDEOS.filter(v => v.sites.includes('tarp')), 'Precedent: Chicago Deep Tunnel (TARP)')
-        + videoListHtml(VIDEOS.filter(v => v.sites.includes('tbm')), 'Tunnel boring machines and tunnel builds');
+        + videoListHtml(VIDEOS.filter(v => v.sites.includes('tbm')), 'Tunnel boring machines and tunnel builds')
+        + videoListHtml(VIDEOS.filter(v => v.sites.includes('freight')), 'Underground freight and storage');
     }
 
     // Five-pixel, stroke-only icons in the tier colour
