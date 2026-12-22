@@ -722,6 +722,7 @@ async function loadJSON(path) {
       C: { label: 'Claimed',   color: '#94a3b8' }
     };
     const REAL_SITES = await loadJSON('data/realSites.json');
+    const VIDEOS = await loadJSON('data/videos.json');
 
     state.realSitesVisible = true;
     let realPinnedId = null;
@@ -731,6 +732,19 @@ async function loadJSON(path) {
       return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
     }
     function findRealSite(id) { return REAL_SITES.find(x => x.id === id); }
+
+    // Escape text from data files before it goes into HTML
+    function escHtml(t) {
+      return String(t).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
+    }
+    // Related videos for one site, from data/videos.json. Each link is checked before it is listed.
+    function relatedVideosHtml(siteId) {
+      const items = VIDEOS.filter(v => v.sites.includes(siteId));
+      if (!items.length) return '';
+      return `<div class="real-related"><span class="real-related-label">Related videos</span>
+        <ul>${items.map(v => `<li><a href="${escHtml(v.url)}" target="_blank" rel="noopener">${escHtml(v.title)}</a>
+          <span class="real-related-meta">${escHtml(v.channel)} · ${escHtml(v.type)}</span></li>`).join('')}</ul></div>`;
+    }
 
     // Five-pixel, stroke-only icons in the tier colour
     function realIconSvg(kind, x, y, c) {
@@ -790,6 +804,7 @@ async function loadJSON(path) {
             <button type="button" class="real-play">Play clip ${mmss(s.clip.start)}–${mmss(s.clip.end)}</button>
             <a href="https://www.youtube.com/watch?v=${VIDEO_ID}&t=${s.clip.start}s" target="_blank" rel="noopener">Watch on YouTube at ${mmss(s.clip.start)}</a>
           </div>` : ''}
+        ${relatedVideosHtml(s.id)}
         <div class="real-source">Source: ${s.source}</div>`;
     }
 

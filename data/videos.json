@@ -1,0 +1,62 @@
+[
+  {
+    "id": "greenbrier-backstory",
+    "title": "The Greenbrier Bunker: The Rest of the Story (Part 1: The Backstory)",
+    "channel": "TheGreenbrier",
+    "url": "https://www.youtube.com/watch?v=kblFRqmdjbs",
+    "type": "Official",
+    "sites": ["greenbrier"],
+    "note": "Resort channel; covers the hotel's history before the bunker. Existence and title checked; claims not checked.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "greenbrier-discovery",
+    "title": "The Greenbrier Resort's Secret Cold War Bunker",
+    "channel": "Legendary Locations | Discovery UK",
+    "url": "https://www.youtube.com/watch?v=rcSyg-1g33Q",
+    "type": "Documentary",
+    "sites": ["greenbrier"],
+    "note": "Television segment on the bunker (Project Greek Island). Channel corrected from the source table, which named a different channel.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "titan2-tour",
+    "title": "The Last Titan II Nuclear Missile Silo in America",
+    "channel": "Ellie in Space",
+    "url": "https://www.youtube.com/watch?v=Nf3uH3luqNg",
+    "type": "Fan / Tour",
+    "sites": ["titan2"],
+    "note": "Creator tour at the Titan Missile Museum. Treat technical figures as secondary to museum sources.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "nts-1968",
+    "title": "Underground Nuclear Weapons Testing (1968)",
+    "channel": "atomcentral",
+    "url": "https://www.youtube.com/watch?v=PTjPVPiG9jw",
+    "type": "Archival",
+    "sites": ["nts"],
+    "note": "Restored 1968 government film on underground testing. Reflects Cold War framing.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "nts-1955",
+    "title": "Atomic Tests in Nevada: The Story of AEC's Continental Proving Ground (1955)",
+    "channel": "A/V Geeks 16mm Films",
+    "url": "https://www.youtube.com/watch?v=gVU0lt_NNME",
+    "type": "Archival",
+    "sites": ["nts"],
+    "note": "1955 AEC film. Its public-safety claims are historical assurances, not established facts.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "nts-journeys",
+    "title": "Atomic Journeys - The Nevada Test Site",
+    "channel": "atomcentral",
+    "url": "https://www.youtube.com/watch?v=Z7X7QNDi1mQ",
+    "type": "Documentary",
+    "sites": ["nts"],
+    "note": "Existence checked. The narrator named in the source table has not been verified.",
+    "checked": "oEmbed 2026-12-22"
+  }
+]
