@@ -1,0 +1,127 @@
+[
+  {
+    "id": "titan2",
+    "name": "Titan II Missile Silo",
+    "place": "Sahuarita, AZ",
+    "lat": 31.902,
+    "lon": -110.997,
+    "tier": "A",
+    "icon": "silo",
+    "stat": "103 ft missile · 9 MT · 1 of 54 sites",
+    "source": "Titan Missile Museum (public)",
+    "note": "Decommissioned 1960s retaliatory launch site. The missile sat in a shock-isolated launch tube.",
+    "review": "Cable-way wording to be checked against the museum.",
+    "clip": {
+      "start": 233,
+      "end": 490
+    }
+  },
+  {
+    "id": "greenbrier",
+    "name": "The Greenbrier Bunker",
+    "place": "White Sulphur Springs, WV",
+    "lat": 37.788,
+    "lon": -80.298,
+    "tier": "A",
+    "icon": "bunker",
+    "stat": "~720 ft below resort · 25-ton door · 1,000+ capacity",
+    "source": "Greenbrier Bunker (public tours)",
+    "note": "Congressional continuity-of-government facility, ordered under Eisenhower. Construction began 1958; completed around 1961–62. Exposed 1992.",
+    "review": "Door weight and capacity to be confirmed from a primary source.",
+    "clip": {
+      "start": 1520,
+      "end": 1915
+    }
+  },
+  {
+    "id": "threerivers",
+    "name": "Three Rivers Tunnel",
+    "place": "Fort Wayne, IN",
+    "lat": 41.079,
+    "lon": -85.139,
+    "tier": "A",
+    "icon": "tbm",
+    "stat": "~5 mi long · 19 ft diameter (per episode)",
+    "source": "City of Fort Wayne (to confirm)",
+    "note": "Public combined-sewer overflow tunnel. Existence is public record.",
+    "review": "Length and diameter are from the episode, not yet a primary source.",
+    "clip": {
+      "start": 825,
+      "end": 1051
+    }
+  },
+  {
+    "id": "muscatatuck",
+    "name": "Muscatatuck Training Center",
+    "place": "Butlerville, IN",
+    "lat": 39.074,
+    "lon": -85.585,
+    "tier": "B",
+    "icon": "train",
+    "img": "images/muscatatuck.jpg",
+    "credit": "Photo by Sgt. Hector Tinoco, Indiana National Guard Headquarters. Public domain (DVIDS 7352736).",
+    "stat": "1,000 acres (to confirm) · underground training",
+    "source": "Indiana National Guard (to confirm)",
+    "note": "Shown in the episode as a military training facility in Indiana. Night-vision and echo-location claims are reported, not confirmed.",
+    "review": "Facility name and acreage are not stated on screen.",
+    "clip": {
+      "start": 2255,
+      "end": 2460
+    }
+  },
+  {
+    "id": "nellis",
+    "name": "Nellis AFB",
+    "place": "NV",
+    "lat": 36.236,
+    "lon": -115.034,
+    "tier": "A",
+    "icon": "base",
+    "img": "images/nellis.jpg",
+    "credit": "U.S. Air Force photo by William R. Lewis. Public domain (DVIDS 8917248).",
+    "stat": "Adjacent to Nevada Test & Training Range",
+    "source": "USAF (public)",
+    "note": "",
+    "review": "",
+    "clip": {
+      "start": 666,
+      "end": 726
+    }
+  },
+  {
+    "id": "area51",
+    "name": "Area 51 / Groom Lake",
+    "place": "NV",
+    "lat": 37.235,
+    "lon": -115.811,
+    "tier": "A",
+    "icon": "base",
+    "stat": "Existence FOIA-confirmed 2013",
+    "source": "CIA FOIA release (2013)",
+    "note": "Existence confirmed. Underground tunnel claims are not confirmed.",
+    "review": "",
+    "clip": {
+      "start": 558,
+      "end": 665
+    }
+  },
+  {
+    "id": "nts",
+    "name": "Nevada Test Site",
+    "place": "NV",
+    "lat": 37.06,
+    "lon": -116.05,
+    "tier": "A",
+    "icon": "test",
+    "img": "images/nts.jpg",
+    "credit": "Photo courtesy of National Nuclear Security Administration / Nevada Site Office. Public domain (Wikimedia Commons).",
+    "stat": "Underground nuclear tests, post-1963",
+    "source": "DOE / NNSA (public)",
+    "note": "",
+    "review": "",
+    "clip": {
+      "start": 727,
+      "end": 773
+    }
+  }
+]

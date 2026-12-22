@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subterranean US Highway Explorer — Speculative Concept</title>
+  <!-- Optional CDNs; critical layout CSS is inlined below so offline/disk opening works cleanly -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+</head>
+<body class="cad-grid-bg">
+  <!-- Screen-reader depth announcements -->
+  <div id="liveRegion" role="status" aria-live="polite" class="sr-only">Layer 0: Surface Interstate, 0 ft below local grade.</div>
+
+  <div class="app-shell">
+    <!-- HEADER -->
+    <header class="app-header">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-lg flex items-center justify-center border border-cyan-400/40 bg-slate-900/90 flex-shrink-0">
+          <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 12l10 5 10-5"/>
+            <path d="M2 17l10 5 10-5"/>
+          </svg>
+        </div>
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-sm font-bold tracking-wide text-slate-100 leading-tight truncate">
+              Subterranean US Highway Explorer
+            </h1>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-mono-tech font-semibold border border-amber-400/50 bg-amber-500/15 text-amber-300">
+              Speculative concept — not a real project
+            </span>
+          </div>
+          <p class="text-[10px] font-mono-tech text-slate-400 mt-0.5">
+            All depths are <strong class="text-cyan-300">below local grade</strong> • 4-strata interstate bore visualizer
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <button id="modeToggleBtn" class="hud-btn active" title="Toggle Geographic vs Schematic projection">
+          <span id="modeToggleLabel">MODE: GEOGRAPHIC</span>
+        </button>
+        <button id="explodeToggleBtn" class="hud-btn" title="Toggle 3D exploded stack (Key: E)">
+          <span id="explodeToggleLabel">EXPLODED: OFF</span>
+        </button>
+        <button id="resetBtn" class="hud-btn" title="Reset view (Key: R)">
+          <span>RESET</span>
+        </button>
+        <button id="mobileSheetBtn" class="hud-btn mobile-sheet-toggle">
+          <span>INSPECTOR</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MAIN BODY -->
+    <div class="app-body">
+      <!-- LEFT PANEL: STRATA & CORRIDORS -->
+      <aside id="leftPanel" class="left-panel custom-scroll" aria-label="Strata layers and corridor filters">
+        <div class="glass-panel p-3">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[10px] font-mono-tech uppercase tracking-widest text-slate-400">Strata (Below Local Grade)</span>
+            <span id="depthReadout" class="text-[11px] font-mono-tech font-semibold text-amber-300">0 ft</span>
+          </div>
+
+          <div id="layerButtons" class="layer-btn-row flex flex-col gap-1.5">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="mt-3 pt-2.5 border-t border-slate-700/60">
+            <div class="flex justify-between text-[9px] font-mono-tech text-slate-400 mb-1">
+              <span>0 ft</span>
+              <span>−50 ft</span>
+              <span>−150 ft</span>
+              <span>−300 ft</span>
+            </div>
+            <input id="depthSlider" type="range" min="0" max="3" step="0.01" value="0" class="depth-slider" aria-label="Depth strata slider from 0 to 3" />
+          </div>
+        </div>
+
+        <!-- Hub list & search: the fast keyboard path to all 16 hubs -->
+        <div class="glass-panel p-3 hub-list-panel">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[10px] font-mono-tech uppercase tracking-widest text-slate-400">Hubs</span>
+            <span id="hubListHeader" class="text-[10px] font-mono-tech text-cyan-400">All · 16 hubs</span>
+          </div>
+          <label for="hubSearch" class="sr-only">Search city or state</label>
+          <input id="hubSearch" type="search" placeholder="Search city or state" autocomplete="off"
+                 class="w-full mb-2 px-2 py-1.5 rounded-md bg-slate-900/80 border border-slate-700 text-xs text-slate-100 font-mono-tech" />
+          <ul id="hubList" class="space-y-1 max-h-56 overflow-y-auto custom-scroll" aria-label="Hub list"></ul>
+          <p id="hubListEmpty" class="text-[11px] text-slate-400 mt-1" hidden>No matching hubs.</p>
+        </div>
+
+        <!-- Real underground sites (tiered): sample of verified and reported sites -->
+        <div class="glass-panel p-3 corridor-panel-desktop real-sites-panel">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[10px] font-mono-tech uppercase tracking-widest text-slate-400">Real Underground Sites (Tiered)</span>
+          </div>
+          <label class="flex items-center gap-2 text-[11px] text-slate-200 mb-2">
+            <input id="realSitesToggle" type="checkbox" checked />
+            <span>Show real underground sites</span>
+          </label>
+          <ul id="realSitesList" class="space-y-1 max-h-56 overflow-y-auto custom-scroll" aria-label="Real sites list"></ul>
+          <div class="mt-2 text-[10px] font-mono-tech text-slate-400 flex flex-wrap gap-x-3">
+            <span><span style="color:#10b981">●</span> Confirmed</span>
+            <span><span style="color:#f59e0b">●</span> Reported</span>
+            <span><span style="color:#94a3b8">●</span> Claimed</span>
+          </div>
+        </div>
+
+        <!-- Corridor Filter Chips -->
+        <div class="glass-panel p-3 corridor-panel-desktop">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[10px] font-mono-tech uppercase tracking-widest text-slate-400">Highlight Corridor</span>
+            <button id="clearCorridorBtn" class="text-[10px] font-mono-tech text-cyan-400 hover:underline hidden">Clear</button>
+          </div>
+          <div id="corridorChips" class="flex flex-wrap gap-1.5">
+            <!-- Populated by JS -->
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-slate-700/50 text-[10px] font-mono-tech text-slate-400 leading-relaxed">
+            Keys: <kbd class="px-1 rounded bg-slate-800 text-slate-200">1–4</kbd> layers •
+            <kbd class="px-1 rounded bg-slate-800 text-slate-200">↑↓</kbd> step •
+            <kbd class="px-1 rounded bg-slate-800 text-slate-200">E</kbd> explode •
+            <kbd class="px-1 rounded bg-slate-800 text-slate-200">R</kbd> reset
+          </div>
+        </div>
+        <!-- Infrastructure layers (sample data, all off by default) -->
+        <div class="glass-panel p-3 corridor-panel-desktop">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[10px] font-mono-tech uppercase tracking-widest text-slate-400">Infrastructure Layers</span>
+            <span class="text-[9px] font-mono-tech text-slate-500">sample data</span>
+          </div>
+          <div id="infraToggles" class="flex flex-col gap-1 text-[11px] text-slate-200"></div>
+          <p class="mt-2 text-[9px] font-mono-tech text-slate-500 leading-relaxed">Points show on the active stratum and hide when exploded.</p>
+        </div>
+      </aside>
+
+      <!-- CENTER: 3D LAYERED MAP STAGE -->
+      <main id="mapViewport" class="map-viewport" aria-label="Interactive 3D layered US highway map">
+        <div class="stage-3d">
+          <div id="mapStack" class="map-stack mode-geographic">
+            <!-- 4 SVG stratum layers built once by JS -->
+          </div>
+        </div>
+        <!-- Depth HUD ruler (hidden below 900 px) -->
+        <aside id="depthRuler" class="depth-ruler" aria-label="Depth ruler, below local grade">
+          <div class="depth-ruler-head">DEPTH BELOW<br>LOCAL GRADE</div>
+          <div class="depth-ruler-track">
+            <div class="depth-ruler-axis"></div>
+            <button type="button" class="depth-tick" data-depth-index="0" style="top:0%"><span>L0 · 0</span></button>
+            <button type="button" class="depth-tick" data-depth-index="1" style="top:18%"><span>L1 · −50</span></button>
+            <button type="button" class="depth-tick" data-depth-index="2" style="top:46%"><span>L2 · −150</span></button>
+            <button type="button" class="depth-tick" data-depth-index="3" style="top:100%"><span>L3 · −300</span></button>
+            <div class="depth-silhouette" style="top:calc(18% + 16px)">
+              <svg width="10" height="22" viewBox="0 0 10 22" aria-hidden="true"><circle cx="5" cy="3" r="2.6" fill="#fff"/><rect x="2.5" y="6" width="5" height="9" rx="1.5" fill="#fff"/><rect x="2.8" y="14" width="1.9" height="8" fill="#fff"/><rect x="5.3" y="14" width="1.9" height="8" fill="#fff"/></svg>
+              <span>6 ft human</span>
+            </div>
+            <div class="depth-silhouette" style="top:calc(46% + 16px)">
+              <svg width="40" height="18" viewBox="0 0 56 22" aria-hidden="true"><rect x="0" y="4" width="34" height="13" rx="2" fill="#fff"/><path d="M34 8h10l6 5v4H34z" fill="#fff"/><circle cx="9" cy="19" r="2" fill="#fff"/><circle cx="28" cy="19" r="2" fill="#fff"/><circle cx="41" cy="19" r="2" fill="#fff"/></svg>
+              <span>13.5 ft semi</span>
+            </div>
+            <div id="depthMarker" class="depth-marker" style="top:0%"></div>
+          </div>
+        </aside>
+        <div id="infraTooltip" class="infra-tooltip" hidden></div>
+        <div id="infraPopup" class="infra-popup" role="dialog" aria-label="Infrastructure point details" hidden></div>
+        <div id="realSitePopup" class="real-popup" role="dialog" aria-label="Real site details" hidden></div>
+        <div class="hidden sm:block absolute bottom-3 left-3 z-10 font-mono-tech text-[10px] text-slate-500 pointer-events-none">
+          Scroll wheel on map or drag vertically to scrub depth • Click/Enter any hub
+        </div>
+      </main>
+
+      <!-- RIGHT PANEL (DESKTOP) / BOTTOM SHEET (MOBILE): HUB INSPECTOR -->
+      <aside id="inspectorPanel" class="inspector-panel" aria-label="Hub section inspector">
+        <div class="glass-panel flex flex-col h-full overflow-hidden">
+          <!-- Inspector Header -->
+          <div class="px-4 py-3 border-b border-slate-700/60 flex items-start justify-between gap-2">
+            <div>
+              <div class="flex items-center gap-2">
+                <span id="hubCode" class="px-1.5 py-0.5 rounded text-[10px] font-mono-tech font-bold bg-amber-500/20 text-amber-300 border border-amber-400/40">CHI</span>
+                <h2 id="hubName" class="text-base font-bold text-white leading-tight">Select a Hub</h2>
+              </div>
+              <p id="hubCorridors" class="text-[11px] font-mono-tech text-cyan-400 mt-0.5">Click any marker on the map</p>
+            </div>
+            <button id="mobileCloseBtn" class="hud-btn mobile-close-btn" aria-label="Close inspector">Close</button>
+          </div>
+
+          <!-- Scrollable Inspector Body -->
+          <div id="inspectorBody" class="p-3.5 overflow-y-auto custom-scroll flex-1 space-y-3.5">
+            <!-- Stats Grid -->
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="p-2 rounded-lg bg-slate-900/75 border border-slate-700/60">
+                <div class="text-[9px] font-mono-tech text-slate-400">L2 BORE DIAMETER</div>
+                <div id="statBore" class="font-mono-tech font-semibold text-amber-300 mt-0.5">Twin 56 ft</div>
+              </div>
+              <div class="p-2 rounded-lg bg-slate-900/75 border border-slate-700/60">
+                <div class="text-[9px] font-mono-tech text-slate-400">EXPRESS LANES</div>
+                <div id="statLanes" class="font-mono-tech font-semibold text-slate-100 mt-0.5">8 (4+4)</div>
+              </div>
+              <div class="p-2 rounded-lg bg-slate-900/75 border border-slate-700/60">
+                <div class="text-[9px] font-mono-tech text-slate-400">DEPTH (BELOW GRADE)</div>
+                <div class="font-mono-tech font-semibold text-cyan-300 mt-0.5">L2: −150 ft · L3: −300 ft</div>
+              </div>
+              <div class="p-2 rounded-lg bg-slate-900/75 border border-slate-700/60">
+                <div class="text-[9px] font-mono-tech text-slate-400">EST. COST RANGE</div>
+                <div id="statCost" class="font-mono-tech font-semibold text-emerald-300 mt-0.5">—</div>
+              </div>
+              <div class="p-2 rounded-lg bg-slate-900/75 border border-slate-700/60">
+                <div class="text-[9px] font-mono-tech text-slate-400">SURFACE ELEVATION</div>
+                <div id="statSurfElev" class="font-mono-tech font-semibold text-slate-100 mt-0.5">—</div>
+              </div>
+              <div class="p-2 rounded-lg bg-slate-900/75 border border-cyan-500/35">
+                <div class="text-[9px] font-mono-tech text-cyan-400">L3 VS SEA LEVEL</div>
+                <div id="statTunnelElev" class="font-mono-tech font-semibold text-cyan-200 mt-0.5">—</div>
+              </div>
+              <div class="col-span-2 p-2 rounded-lg bg-slate-900/75 border border-slate-700/60 flex items-center justify-between">
+                <span class="text-[9px] font-mono-tech text-slate-400">EXPRESS CAPACITY</span>
+                <span id="statCapacity" class="font-mono-tech font-semibold text-slate-100">≈ 16,000 veh/hr (350–400k/day)</span>
+              </div>
+            </div>
+
+            <!-- Live Animated Cross-Section Canvas -->
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-[10px] font-mono-tech uppercase tracking-wider text-slate-300">Cross-Section Cutaway</span>
+                <span class="text-[9px] font-mono-tech text-slate-400" id="canvasBoreLabel">2 × 56 ft Twin Bore</span>
+              </div>
+              <div class="rounded-xl overflow-hidden border border-slate-700/80 bg-[#05080f]">
+                <canvas
+                  id="crossSectionCanvas"
+                  style="width:100%; height:330px; display:block;"
+                  aria-label="Animated subterranean highway cross-section showing 8-lane surface interstate, minus 50 ft 16 ft utility gallery, minus 150 ft twin 56 ft express bores or single 92 ft bore with 2 decks each, and minus 300 ft 32 ft freight tube."
+                ></canvas>
+              </div>
+              <!-- Canvas Legend & Scale Note -->
+              <div class="flex flex-wrap gap-x-3 gap-y-1 mt-1.5 text-[10px] font-mono-tech text-slate-400">
+                <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-emerald-400"></span>L0 0 ft</span>
+                <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-slate-400"></span>L1 −50 ft (16 ft)</span>
+                <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-400"></span>L2 −150 ft</span>
+                <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-cyan-400"></span>L3 −300 ft (32 ft)</span>
+              </div>
+              <p class="text-[10px] text-slate-400 italic mt-1">
+                Vertical spacing compressed; bore diameters to horizontal scale.
+              </p>
+              <div class="mt-2 flex justify-end">
+                <button id="exportPngBtn" type="button" class="hud-btn" title="Download the cross-section as a PNG">Export PNG</button>
+              </div>
+            </div>
+
+            <!-- Geology & Engineering Notes -->
+            <div class="space-y-2 text-xs">
+              <div class="p-2.5 rounded-lg bg-slate-900/60 border border-slate-700/50">
+                <div class="text-[9px] font-mono-tech uppercase text-amber-400 mb-0.5">Geology</div>
+                <p id="hubGeology" class="text-slate-300 leading-relaxed">Select a hub marker to inspect local bedrock, soil, and groundwater conditions.</p>
+              </div>
+              <div class="p-2.5 rounded-lg bg-slate-900/60 border border-slate-700/50">
+                <div class="text-[9px] font-mono-tech uppercase text-cyan-400 mb-0.5">Engineering Note</div>
+                <p id="hubNote" class="text-slate-300 leading-relaxed">Depths are measured below local surface grade.</p>
+              </div>
+            </div>
+
+            <!-- Dimensions Table -->
+            <div>
+              <div class="text-[10px] font-mono-tech uppercase tracking-wider text-slate-400 mb-1.5">Conceptual Dimensions</div>
+              <div class="rounded-lg border border-slate-700/60 overflow-hidden text-[11px]">
+                <table class="w-full text-left border-collapse">
+                  <tbody class="divide-y divide-slate-800/80 font-mono-tech">
+                    <tr class="bg-slate-900/40"><td class="py-1.5 px-2.5 text-slate-400">Lane width</td><td class="py-1.5 px-2.5 text-right text-slate-200">12 ft</td></tr>
+                    <tr><td class="py-1.5 px-2.5 text-slate-400">Vertical clearance</td><td class="py-1.5 px-2.5 text-right text-slate-200">16 ft</td></tr>
+                    <tr class="bg-slate-900/40"><td class="py-1.5 px-2.5 text-slate-400">Semi trailer height</td><td class="py-1.5 px-2.5 text-right text-slate-200">13.5 ft</td></tr>
+                    <tr><td class="py-1.5 px-2.5 text-slate-400">Max grade</td><td class="py-1.5 px-2.5 text-right text-slate-200">4% des / 6% abs</td></tr>
+                    <tr class="bg-slate-900/40"><td class="py-1.5 px-2.5 text-slate-400">Egress cross-passage</td><td class="py-1.5 px-2.5 text-right text-slate-200">≤ 800 ft (NFPA 502)</td></tr>
+                    <tr><td class="py-1.5 px-2.5 text-slate-400">Min rock cover</td><td class="py-1.5 px-2.5 text-right text-slate-200">1.5 × diameter</td></tr>
+                    <tr class="bg-slate-900/40"><td class="py-1.5 px-2.5 text-slate-400">Express capacity</td><td class="py-1.5 px-2.5 text-right text-slate-200">≈ 16k veh/hr · 350–400k/day</td></tr>
+                    <tr><td class="py-1.5 px-2.5 text-slate-400">Freight tube</td><td class="py-1.5 px-2.5 text-right text-slate-200">≈ 60 pods/hr · 2k pallets</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Real-Project Benchmarks -->
+            <div>
+              <div class="text-[10px] font-mono-tech uppercase tracking-wider text-slate-400 mb-1.5">Real-Project Reference</div>
+              <div class="flex flex-wrap gap-1.5 font-mono-tech text-[10px]">
+                <span class="px-2 py-1 rounded bg-slate-800/80 border border-slate-600/50 text-slate-200">SR 99 Alaskan Way 57 ft</span>
+                <span class="px-2 py-1 rounded bg-slate-800/80 border border-slate-600/50 text-slate-200">Big Dig max 120 ft</span>
+                <span class="px-2 py-1 rounded bg-slate-800/80 border border-slate-600/50 text-slate-200">Crossrail 130 ft</span>
+                <span class="px-2 py-1 rounded bg-slate-800/80 border border-slate-600/50 text-slate-200">Gotthard overburden 7,500 ft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <footer class="app-footer">Speculative concept for illustration. Capacity values are illustrative, not sourced. Geology notes are conceptual, not engineering data. Infrastructure points are sample coordinates.</footer>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>

@@ -1,0 +1,305 @@
+[
+  {
+    "id": "sea",
+    "code": "SEA",
+    "name": "Seattle",
+    "st": "WA",
+    "lon": -122.33,
+    "lat": 47.6,
+    "elev": 175,
+    "corridors": [
+      "I-5",
+      "I-90"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$1.8–2.6B/mi",
+    "geology": "Glacial till over Puget Sound sediments; Seattle fault, high groundwater.",
+    "note": "Cascadia/seismic joints at every shaft."
+  },
+  {
+    "id": "sfo",
+    "code": "SFO",
+    "name": "San Francisco",
+    "st": "CA",
+    "lon": -122.42,
+    "lat": 37.77,
+    "elev": 52,
+    "corridors": [
+      "I-80"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$2.2–3.4B/mi",
+    "geology": "Franciscan melange at depth; bay mud; San Andreas & Hayward traces.",
+    "note": "Mixed-face clay/rock TBM."
+  },
+  {
+    "id": "lax",
+    "code": "LAX",
+    "name": "Los Angeles",
+    "st": "CA",
+    "lon": -118.24,
+    "lat": 34.05,
+    "elev": 285,
+    "corridors": [
+      "I-5",
+      "I-10",
+      "I-15"
+    ],
+    "bore": "Single 92 ft",
+    "singleBore": true,
+    "lanes": "8 (4+4)",
+    "cost": "$2.0–3.0B/mi",
+    "geology": "Puente/Repetto basin fill; Newport-Inglewood fault; methane and tar sands.",
+    "note": "Gas mitigation required."
+  },
+  {
+    "id": "phx",
+    "code": "PHX",
+    "name": "Phoenix",
+    "st": "AZ",
+    "lon": -112.07,
+    "lat": 33.45,
+    "elev": 1086,
+    "corridors": [
+      "I-10",
+      "I-15"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$0.7–1.2B/mi",
+    "geology": "Alluvial basin fill with caliche lenses; low water table.",
+    "note": "Caliche slows cutter wear."
+  },
+  {
+    "id": "den",
+    "code": "DEN",
+    "name": "Denver",
+    "st": "CO",
+    "lon": -104.99,
+    "lat": 39.74,
+    "elev": 5280,
+    "corridors": [
+      "I-70"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$1.1–1.8B/mi",
+    "geology": "Pierre Shale (swelling) under Denver Formation.",
+    "note": "At 5,280 ft elevation, a −300 ft tunnel is still +4,980 ft above sea level."
+  },
+  {
+    "id": "dfw",
+    "code": "DFW",
+    "name": "Dallas–Fort Worth",
+    "st": "TX",
+    "lon": -96.8,
+    "lat": 32.78,
+    "elev": 430,
+    "corridors": [
+      "I-20",
+      "I-35"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$0.9–1.5B/mi",
+    "geology": "Eagle Ford Shale / Austin Chalk; competent but fractured.",
+    "note": "Chalk is ideal; shallow utility density is the real constraint."
+  },
+  {
+    "id": "hou",
+    "code": "HOU",
+    "name": "Houston",
+    "st": "TX",
+    "lon": -95.37,
+    "lat": 29.76,
+    "elev": 80,
+    "corridors": [
+      "I-10"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$1.3–2.0B/mi",
+    "geology": "Gulf Coast clay and sand; regional subsidence; very high water table.",
+    "note": "Pressure-balanced TBM + permanent dewatering."
+  },
+  {
+    "id": "msp",
+    "code": "MSP",
+    "name": "Minneapolis",
+    "st": "MN",
+    "lon": -93.27,
+    "lat": 44.98,
+    "elev": 830,
+    "corridors": [
+      "I-35",
+      "I-90",
+      "I-94"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$0.9–1.4B/mi",
+    "geology": "St. Peter Sandstone over Prairie du Chien dolomite.",
+    "note": "Sandstone below water table; dolomite excellent."
+  },
+  {
+    "id": "chi",
+    "code": "CHI",
+    "name": "Chicago",
+    "st": "IL",
+    "lon": -87.63,
+    "lat": 41.88,
+    "elev": 594,
+    "corridors": [
+      "I-55",
+      "I-80",
+      "I-90",
+      "I-94"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$1.5–2.2B/mi",
+    "geology": "Niagara dolomite at depth; dense legacy utility field above.",
+    "note": "Bedrock superb; shallow utilities and the river are the barrier."
+  },
+  {
+    "id": "dtw",
+    "code": "DTW",
+    "name": "Detroit",
+    "st": "MI",
+    "lon": -83.05,
+    "lat": 42.33,
+    "elev": 600,
+    "corridors": [
+      "I-75",
+      "I-94"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$1.2–1.8B/mi",
+    "geology": "Antrim Shale / limestone; glacial till near surface.",
+    "note": "Competent shale below glacial cover."
+  },
+  {
+    "id": "atl",
+    "code": "ATL",
+    "name": "Atlanta",
+    "st": "GA",
+    "lon": -84.39,
+    "lat": 33.75,
+    "elev": 1050,
+    "corridors": [
+      "I-20",
+      "I-75"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$0.6–1.0B/mi",
+    "geology": "Piedmont crystalline bedrock (granite/schist); minimal groundwater.",
+    "note": "Easiest large-bore geology in the eastern network."
+  },
+  {
+    "id": "mia",
+    "code": "MIA",
+    "name": "Miami",
+    "st": "FL",
+    "lon": -80.19,
+    "lat": 25.76,
+    "elev": 6,
+    "corridors": [
+      "I-75",
+      "I-95"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$1.2–1.9B/mi",
+    "geology": "Miami Oolite porous limestone; saltwater intrusion.",
+    "note": "At 6 ft elevation, −300 ft is 294 ft BELOW sea level. Permanent dewatering + corrosion control."
+  },
+  {
+    "id": "dca",
+    "code": "DCA",
+    "name": "Washington",
+    "st": "DC",
+    "lon": -77.04,
+    "lat": 38.9,
+    "elev": 25,
+    "corridors": [
+      "I-95"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$2.0–3.2B/mi",
+    "geology": "Potomac Formation soft clay/sand; high water table.",
+    "note": "Ground freezing or slurry shields near the Potomac."
+  },
+  {
+    "id": "phl",
+    "code": "PHL",
+    "name": "Philadelphia",
+    "st": "PA",
+    "lon": -75.17,
+    "lat": 39.95,
+    "elev": 39,
+    "corridors": [
+      "I-95"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$1.4–2.2B/mi",
+    "geology": "Wissahickon schist; river sediments.",
+    "note": "Urban river crossings require slurry-balance shields."
+  },
+  {
+    "id": "nyc",
+    "code": "NYC",
+    "name": "New York",
+    "st": "NY",
+    "lon": -74.01,
+    "lat": 40.71,
+    "elev": 33,
+    "corridors": [
+      "I-80",
+      "I-95"
+    ],
+    "bore": "Single 92 ft",
+    "singleBore": true,
+    "lanes": "8 (4+4)",
+    "cost": "$2.5–4.0B/mi",
+    "geology": "Manhattan Schist, glacial till, river sediments.",
+    "note": "Schist excellent; cost is in shafts and utility density."
+  },
+  {
+    "id": "bos",
+    "code": "BOS",
+    "name": "Boston",
+    "st": "MA",
+    "lon": -71.06,
+    "lat": 42.36,
+    "elev": 141,
+    "corridors": [
+      "I-90",
+      "I-95"
+    ],
+    "bore": "Twin 56 ft",
+    "singleBore": false,
+    "lanes": "8 (4+4)",
+    "cost": "$2.1–3.3B/mi",
+    "geology": "Boston Blue Clay over till/argillite; squeezing ground, historic waterfront fill.",
+    "note": "Deep bracing and waterfront settlement monitoring required."
+  }
+]
