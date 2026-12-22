@@ -797,7 +797,7 @@ async function loadJSON(path) {
         url: v.url,
         startAt: 3,
         onFailed: () => {
-          box.insertAdjacentHTML('afterend', `<p class="real-note">Video unavailable here. <a href="${escHtml(v.url)}" target="_blank" rel="noopener">Watch on YouTube</a></p>`);
+          box.insertAdjacentHTML('afterend', `<p class="real-note">Video unavailable here. <a href="${escHtml(v.url)}" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>`);
         },
         onClose: () => { realPlayer = null; },
       });
