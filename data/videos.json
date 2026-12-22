@@ -298,5 +298,125 @@
     ],
     "note": "Polish-language explainer (the source table gave an English title). Covers unsourced Bob Lazar claims alongside declassified records.",
     "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-bertha-breakthrough",
+    "title": "The ULTIMATE look at Bertha’s breakthrough",
+    "channel": "wsdot",
+    "url": "https://www.youtube.com/watch?v=sLum1jxW1ls",
+    "type": "Official",
+    "sites": [
+      "tbm"
+    ],
+    "note": "State DOT footage of the Seattle SR 99 TBM (Bertha) finishing its bore.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-bertha-steering",
+    "title": "Underneath Seattle: Steering Bertha",
+    "channel": "wsdot",
+    "url": "https://www.youtube.com/watch?v=t5szTFyUUgo",
+    "type": "Official",
+    "sites": [
+      "tbm"
+    ],
+    "note": "State DOT engineering explainer with an underground operator.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-bertha-360",
+    "title": "A 360 video tour of Bertha and Seattle’s SR 99 tunnel",
+    "channel": "wsdot",
+    "url": "https://www.youtube.com/watch?v=jOhpnR5L4jU",
+    "type": "Official",
+    "sites": [
+      "tbm"
+    ],
+    "note": "Interactive 360° footage inside the SR 99 bore.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-prufrock",
+    "title": "See how Prufrock Continuously Mines!",
+    "channel": "The Boring Company",
+    "url": "https://www.youtube.com/watch?v=YY2mW1SrTVI",
+    "type": "Official (company)",
+    "sites": [
+      "tbm"
+    ],
+    "note": "Company promotional footage. Speed and expansion claims are company projections.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-herrenknecht-2024",
+    "title": "Herrenknecht Highlights 2024",
+    "channel": "Herrenknecht AG",
+    "url": "https://www.youtube.com/watch?v=rtDUCzd-uis",
+    "type": "Official (manufacturer)",
+    "sites": [
+      "tbm"
+    ],
+    "note": "Manufacturer's corporate highlight reel.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-herrenknecht-2023",
+    "title": "Herrenknecht Highlights 2023",
+    "channel": "Herrenknecht AG",
+    "url": "https://www.youtube.com/watch?v=4weLkhIn30g",
+    "type": "Official (manufacturer)",
+    "sites": [
+      "tbm"
+    ],
+    "note": "Manufacturer's corporate highlight reel.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-haneda-12m",
+    "title": "Footage: Massive 12-meter tunnel boring machine unveiled for Tokyo's new Haneda Airport access line",
+    "channel": "Nippon Television News Japan",
+    "url": "https://www.youtube.com/watch?v=a1c-ulkNuso",
+    "type": "News",
+    "sites": [
+      "tbm"
+    ],
+    "note": "Broadcast footage of a 12 m TBM unveiling in Japan.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-german-assembly",
+    "title": "A 200-Ton Puzzle: Assembling Germany's Giant Tunnel Boring Machines",
+    "channel": "FD Engineering | Free Documentary - Engineering",
+    "url": "https://www.youtube.com/watch?v=88AIednmQiU",
+    "type": "Documentary",
+    "sites": [
+      "tbm"
+    ],
+    "note": "Documentary on moving and assembling 200-ton TBM components.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-musk-machine",
+    "title": "Elon Musk's New Tunnel Machine Is Unlike Anything We've Seen Before!",
+    "channel": "States 2050",
+    "url": "https://www.youtube.com/watch?v=VVS01Cx09rA",
+    "type": "Fan / Explainer",
+    "sites": [
+      "tbm"
+    ],
+    "note": "Creator compilation. The '<$5M/mile' and 'mile a week' figures are company targets, not verified averages.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tbm-herrenknecht-animation",
+    "title": "Herrenknecht Tunnel Boring Machine (TBM) animation.",
+    "channel": "Hose Supplies",
+    "url": "https://www.youtube.com/watch?v=1DrLQGxpj1Q",
+    "type": "Archival / Technical",
+    "sites": [
+      "tbm"
+    ],
+    "note": "Re-upload of a manufacturer's 3D animation by a supplier channel, not the manufacturer's own.",
+    "checked": "oEmbed 2026-12-22"
   }
 ]
