@@ -250,6 +250,7 @@ async function loadJSON(path) {
               <!-- Infrastructure points (hidden until toggled on; hidden when exploded) -->
               ${infraSvgFor(layer)}
               ${realSitesSvgFor(layer)}
+              ${videoPinsSvgFor()}
 
               <!-- Hub Markers -->
               ${hubsSvg}
@@ -728,6 +729,7 @@ async function loadJSON(path) {
 
     state.realSitesVisible = true;
     let realPinnedId = null;
+    let videoPinnedId = null;
 
     function mmss(sec) {
       const m = Math.floor(sec / 60), r = sec % 60;
@@ -739,22 +741,66 @@ async function loadJSON(path) {
     function escHtml(t) {
       return String(t).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
     }
-    // Related videos for one site, from data/videos.json. Each link is checked before it is listed.
-    function videoListHtml(items, label) {
-      if (!items.length) return '';
-      return `<div class="real-related"><span class="real-related-label">${escHtml(label)}</span>
-        <ul>${items.map(v => `<li><a href="${escHtml(v.url)}" target="_blank" rel="noopener">${escHtml(v.title)}</a>
-          <span class="real-related-meta">${escHtml(v.channel)} · ${escHtml(v.type)}</span></li>`).join('')}</ul></div>`;
+    // Video pins: each collected video with a location is a play pin on the map.
+    // Pins that share a point fan out around it so each one can be clicked.
+    function videoPoint(v) {
+      if (!v.geo) return null;
+      if (v.geo.site) { const s = findRealSite(v.geo.site); return s ? project(s.lon, s.lat) : null; }
+      return project(v.geo.lon, v.geo.lat);
     }
-    function relatedVideosHtml(siteId) {
-      return videoListHtml(VIDEOS.filter(v => v.sites.includes(siteId)), 'Related videos');
+    function videoPinsSvgFor() {
+      const groups = {};
+      VIDEOS.forEach(v => {
+        const p = videoPoint(v);
+        if (!p) return;
+        const k = p.join(',');
+        (groups[k] = groups[k] || { p, items: [] }).items.push(v);
+      });
+      const pins = Object.values(groups).flatMap(g => g.items.map((v, i, arr) => {
+        const n = arr.length;
+        const a = n === 1 ? 0 : (i / n) * Math.PI * 2 - Math.PI / 2;
+        const r = n === 1 ? 0 : 14;
+        const x = g.p[0] + Math.cos(a) * r, y = g.p[1] + Math.sin(a) * r;
+        return `<g class="video-pin" data-video="${escHtml(v.id)}" tabindex="0" role="button" aria-label="Play video: ${escHtml(v.title)}">
+          <circle class="video-hit" cx="${x}" cy="${y}" r="9" />
+          <circle cx="${x}" cy="${y}" r="5.5" fill="#0b1220" stroke="#f472b6" stroke-width="1.2" />
+          <path d="M${x-1.6},${y-2.6} L${x+2.6},${y} L${x-1.6},${y+2.6} Z" fill="#f472b6" />
+        </g>`;
+      }));
+      return `<g class="video-pins" aria-label="Collected videos">${pins.join('')}</g>`;
     }
-    // Precedents: real deep-tunnel projects that the concept is compared against
-    function precedentsHtml() {
-      return videoListHtml(VIDEOS.filter(v => v.sites.includes('tarp')), 'Precedent: Chicago Deep Tunnel (TARP)')
-        + videoListHtml(VIDEOS.filter(v => v.sites.includes('tbm')), 'Tunnel boring machines and tunnel builds')
-        + videoListHtml(VIDEOS.filter(v => v.sites.includes('freight')), 'Underground freight and storage')
-        + videoListHtml(VIDEOS.filter(v => v.sites.includes('viewpoints')), 'Viewpoints: secret-government and Roswell claims (not established fact)');
+
+    function videoPopupHtml(v) {
+      return `
+        <button type="button" class="real-close" aria-label="Close">×</button>
+        <span class="real-tier" style="color:#f472b6">Video · ${escHtml(v.type)}</span>
+        <h3>${escHtml(v.title)}</h3>
+        <div class="mono">${escHtml(v.channel)}</div>
+        ${v.note ? `<p class="real-note">${escHtml(v.note)}</p>` : ''}
+        <div class="real-clip"></div>`;
+    }
+
+    function showVideoPopup(videoId, el) {
+      const v = VIDEOS.find(x => x.id === videoId);
+      if (!v || !el) return;
+      hideRealPopup();
+      videoPinnedId = videoId;
+      const pop = document.getElementById('realSitePopup');
+      pop.innerHTML = videoPopupHtml(v);
+      pop.classList.remove('is-transient');
+      pop.hidden = false;
+      positionOverlay(pop, el.getBoundingClientRect());
+      pop.querySelector('.real-close').addEventListener('click', e => { e.stopPropagation(); hideRealPopup(); });
+      const box = pop.querySelector('.real-clip');
+      box.classList.add('is-player');
+      realPlayer = new CurtainVideoPlayer(box, {
+        url: v.url,
+        startAt: 3,
+        onFailed: () => {
+          box.insertAdjacentHTML('afterend', `<p class="real-note">Video unavailable here. <a href="${escHtml(v.url)}" target="_blank" rel="noopener">Watch on YouTube</a></p>`);
+        },
+        onClose: () => { realPlayer = null; },
+      });
     }
 
     // Five-pixel, stroke-only icons in the tier colour
@@ -795,7 +841,6 @@ async function loadJSON(path) {
           </button>
         </li>`).join('');
       list.querySelectorAll('button[data-site]').forEach(b => b.addEventListener('click', () => selectRealSite(b.dataset.site)));
-      list.insertAdjacentHTML('afterend', precedentsHtml());
       document.getElementById('realSitesToggle').addEventListener('change', e => setRealSites(e.target.checked));
     }
 
@@ -816,7 +861,6 @@ async function loadJSON(path) {
             <button type="button" class="real-play">Play clip ${mmss(s.clip.start)}–${mmss(s.clip.end)}</button>
             <a href="https://www.youtube.com/watch?v=${VIDEO_ID}&t=${s.clip.start}s" target="_blank" rel="noopener">Watch on YouTube at ${mmss(s.clip.start)}</a>
           </div>` : ''}
-        ${relatedVideosHtml(s.id)}
         <div class="real-source">Source: ${s.source}</div>`;
     }
 
@@ -862,6 +906,7 @@ async function loadJSON(path) {
 
     function hideRealPopup() {
       destroyRealPlayer();
+      videoPinnedId = null;
       const p = document.getElementById('realSitePopup');
       p.hidden = true;
       p.innerHTML = '';
@@ -900,7 +945,7 @@ async function loadJSON(path) {
       // Nearest site under the pointer wins, so overlapping hit areas (Area 51 / NTS) resolve correctly
       let realHoverId = null;
       stack.addEventListener('mousemove', e => {
-        if (realPinnedId) return;
+        if (realPinnedId || videoPinnedId) return;
         const active = document.querySelector('.stratum-layer.active-layer');
         if (!active) return;
         let best = null, bestD = 14;
@@ -914,11 +959,13 @@ async function loadJSON(path) {
         if (best) showRealPopup(best, false); else hideRealPopup();
       });
       stack.addEventListener('mouseleave', () => {
-        if (realPinnedId) return;
+        if (realPinnedId || videoPinnedId) return;
         realHoverId = null;
         hideRealPopup();
       });
       stack.addEventListener('click', e => {
+        const vp = e.target.closest('.video-pin');
+        if (vp) { e.stopPropagation(); showVideoPopup(vp.dataset.video, vp); return; }
         const el = e.target.closest('.real-site');
         if (!el) return;
         e.stopPropagation();
@@ -927,17 +974,28 @@ async function loadJSON(path) {
       });
       stack.addEventListener('keydown', e => {
         if (e.key !== 'Enter' && e.key !== ' ') return;
+        const vp = e.target.closest('.video-pin');
+        if (vp) { e.preventDefault(); showVideoPopup(vp.dataset.video, vp); return; }
         const el = e.target.closest('.real-site');
         if (!el) return;
         e.preventDefault();
         selectRealSite(el.dataset.site);
       });
       document.addEventListener('click', e => {
+        if (videoPinnedId) {
+          const vpop = document.getElementById('realSitePopup');
+          if (!vpop.contains(e.target) && !e.target.closest('.video-pin')) hideRealPopup();
+          return;
+        }
         if (!realPinnedId) return;
         const pop = document.getElementById('realSitePopup');
         if (!pop.hidden && !pop.contains(e.target) && !e.target.closest('.real-site') && !e.target.closest('#realSitesList')) clearRealSelection();
       });
-      window.addEventListener('keydown', e => { if (e.key === 'Escape' && realPinnedId) clearRealSelection(); });
+      window.addEventListener('keydown', e => {
+        if (e.key !== 'Escape') return;
+        if (videoPinnedId) hideRealPopup();
+        if (realPinnedId) clearRealSelection();
+      });
     }
 
     // =========================================================================

@@ -9,7 +9,10 @@
       "greenbrier"
     ],
     "note": "Resort channel; covers the hotel's history before the bunker. Existence and title checked; claims not checked.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "greenbrier"
+    }
   },
   {
     "id": "greenbrier-discovery",
@@ -21,7 +24,10 @@
       "greenbrier"
     ],
     "note": "Television segment on the bunker (Project Greek Island). Channel corrected from the source table, which named a different channel.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "greenbrier"
+    }
   },
   {
     "id": "titan2-tour",
@@ -33,7 +39,10 @@
       "titan2"
     ],
     "note": "Creator tour at the Titan Missile Museum. Treat technical figures as secondary to museum sources.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "titan2"
+    }
   },
   {
     "id": "nts-1968",
@@ -45,7 +54,10 @@
       "nts"
     ],
     "note": "Restored 1968 government film on underground testing. Reflects Cold War framing.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "nts"
+    }
   },
   {
     "id": "nts-1955",
@@ -57,7 +69,10 @@
       "nts"
     ],
     "note": "1955 AEC film. Its public-safety claims are historical assurances, not established facts.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "nts"
+    }
   },
   {
     "id": "nts-journeys",
@@ -69,7 +84,10 @@
       "nts"
     ],
     "note": "Existence checked. The narrator named in the source table has not been verified.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "nts"
+    }
   },
   {
     "id": "tarp-mccook",
@@ -81,7 +99,12 @@
       "tarp"
     ],
     "note": "Agency footage of the 2015 rock blast that connected McCook Reservoir to a TARP tunnel.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -87.63,
+      "lat": 41.88,
+      "place": "Chicago (TARP)"
+    }
   },
   {
     "id": "tarp-virtual-tour",
@@ -93,7 +116,12 @@
       "tarp"
     ],
     "note": "Agency virtual tour of the Deep Tunnel and Chicago water history.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -87.63,
+      "lat": 41.88,
+      "place": "Chicago (TARP)"
+    }
   },
   {
     "id": "tarp-wgn",
@@ -105,7 +133,12 @@
       "tarp"
     ],
     "note": "Local broadcast report on TARP and McCook Reservoir.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -87.63,
+      "lat": 41.88,
+      "place": "Chicago (TARP)"
+    }
   },
   {
     "id": "tarp-apwa",
@@ -117,7 +150,12 @@
       "tarp"
     ],
     "note": "Engineering association site visit to TARP.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -87.63,
+      "lat": 41.88,
+      "place": "Chicago (TARP)"
+    }
   },
   {
     "id": "tarp-megastructures",
@@ -129,7 +167,12 @@
       "tarp"
     ],
     "note": "Explainer. Its size and depth figures are not checked against engineering sources.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -87.63,
+      "lat": 41.88,
+      "place": "Chicago (TARP)"
+    }
   },
   {
     "id": "muscatatuck-ing",
@@ -141,7 +184,10 @@
       "muscatatuck"
     ],
     "note": "Official overview of the training center's capabilities.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "muscatatuck"
+    }
   },
   {
     "id": "muscatatuck-disaster",
@@ -153,7 +199,10 @@
       "muscatatuck"
     ],
     "note": "Public media report on an annual disaster-response exercise.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "muscatatuck"
+    }
   },
   {
     "id": "muscatatuck-unveiled",
@@ -165,7 +214,10 @@
       "muscatatuck"
     ],
     "note": "Independent video series on the training venues. The upload date comes from the source table.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "muscatatuck"
+    }
   },
   {
     "id": "threerivers-waddell",
@@ -177,7 +229,10 @@
       "threerivers"
     ],
     "note": "Contractor video with the chief engineer explaining the project.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "threerivers"
+    }
   },
   {
     "id": "threerivers-foster",
@@ -189,7 +244,10 @@
       "threerivers"
     ],
     "note": "Local media tour down the Foster Park shaft to the tunnel boring machine. The source table gave a different channel name.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "threerivers"
+    }
   },
   {
     "id": "nellis-redflag",
@@ -201,7 +259,10 @@
       "nellis"
     ],
     "note": "On-site coverage at Nellis AFB, April 2025.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "nellis"
+    }
   },
   {
     "id": "nellis-reupload",
@@ -213,7 +274,10 @@
       "nellis"
     ],
     "note": "Re-upload by a third-party channel of USAF footage. Not a DVIDS or Air Force original.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "nellis"
+    }
   },
   {
     "id": "titan2-12news",
@@ -225,7 +289,10 @@
       "titan2"
     ],
     "note": "Local TV report filmed at the museum.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "titan2"
+    }
   },
   {
     "id": "titan2-destinations",
@@ -237,7 +304,10 @@
       "titan2"
     ],
     "note": "Creator tour. Check technical figures against museum sources.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "titan2"
+    }
   },
   {
     "id": "titan2-phoenix",
@@ -249,7 +319,10 @@
       "titan2"
     ],
     "note": "Visitor commentary.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "titan2"
+    }
   },
   {
     "id": "titan2-teenkids",
@@ -261,7 +334,10 @@
       "titan2"
     ],
     "note": "Simplified educational overview.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "titan2"
+    }
   },
   {
     "id": "titan2-private",
@@ -273,7 +349,10 @@
       "titan2"
     ],
     "note": "Privately owned Titan II restoration, not the Sahuarita museum.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "titan2"
+    }
   },
   {
     "id": "area51-natgeo",
@@ -285,7 +364,10 @@
       "area51"
     ],
     "note": "Television documentary. Check its claims against declassified CIA records.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "area51"
+    }
   },
   {
     "id": "area51-polish",
@@ -297,7 +379,10 @@
       "area51"
     ],
     "note": "Polish-language explainer (the source table gave an English title). Covers unsourced Bob Lazar claims alongside declassified records.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "area51"
+    }
   },
   {
     "id": "tbm-bertha-breakthrough",
@@ -309,7 +394,12 @@
       "tbm"
     ],
     "note": "State DOT footage of the Seattle SR 99 TBM (Bertha) finishing its bore.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -122.33,
+      "lat": 47.6,
+      "place": "Seattle (SR 99 tunnel)"
+    }
   },
   {
     "id": "tbm-bertha-steering",
@@ -321,7 +411,12 @@
       "tbm"
     ],
     "note": "State DOT engineering explainer with an underground operator.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -122.33,
+      "lat": 47.6,
+      "place": "Seattle (SR 99 tunnel)"
+    }
   },
   {
     "id": "tbm-bertha-360",
@@ -333,7 +428,12 @@
       "tbm"
     ],
     "note": "Interactive 360° footage inside the SR 99 bore.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -122.33,
+      "lat": 47.6,
+      "place": "Seattle (SR 99 tunnel)"
+    }
   },
   {
     "id": "tbm-prufrock",
@@ -429,7 +529,12 @@
       "freight"
     ],
     "note": "Facility tour of an underground storage complex. The operator is spelled differently in the description and the chapter title. Check the name.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -94.58,
+      "lat": 39.1,
+      "place": "Kansas City area"
+    }
   },
   {
     "id": "freight-storage-tunnels",
@@ -525,7 +630,12 @@
       "freight"
     ],
     "note": "FOX 4 segment on SubTropolis / Paris Brothers, re-uploaded by the operator.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -94.58,
+      "lat": 39.1,
+      "place": "Kansas City area"
+    }
   },
   {
     "id": "freight-hidden-metropolis",
@@ -537,7 +647,12 @@
       "freight"
     ],
     "note": "Underground business complex in Kansas City. The 1,600-person figure is from 2015 reporting; check current numbers.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -94.58,
+      "lat": 39.1,
+      "place": "Kansas City area"
+    }
   },
   {
     "id": "freight-13-mile",
@@ -549,7 +664,12 @@
       "freight"
     ],
     "note": "Explainer on paved roads in a former mine. The 13-mile figure is unverified.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -94.58,
+      "lat": 39.1,
+      "place": "Kansas City area"
+    }
   },
   {
     "id": "freight-space-caves-kenworth",
@@ -561,7 +681,12 @@
       "freight"
     ],
     "note": "Kenworth W900 in the Space Center Caves, Independence, MO.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -92.66,
+      "lat": 37.68,
+      "place": "Lebanon, MO (Space Center caves)"
+    }
   },
   {
     "id": "freight-subtropolis-2013",
@@ -573,7 +698,12 @@
       "freight"
     ],
     "note": "Footage from 2013. Parking and layout may have changed since.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -94.58,
+      "lat": 39.1,
+      "place": "Kansas City area"
+    }
   },
   {
     "id": "freight-warehouse-2008",
@@ -657,7 +787,12 @@
       "viewpoints"
     ],
     "note": "Two-hour podcast on claimed secret bases. Cites no sources.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -107.0,
+      "lat": 36.93,
+      "place": "Dulce, NM"
+    }
   },
   {
     "id": "view-dulce-scifi",
@@ -669,7 +804,12 @@
       "viewpoints"
     ],
     "note": "Fictional film based on the Dulce legend. Not evidence.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -107.0,
+      "lat": 36.93,
+      "place": "Dulce, NM"
+    }
   },
   {
     "id": "view-greenbrier-itshistory",
@@ -681,7 +821,10 @@
       "viewpoints"
     ],
     "note": "Historical overview of the Greenbrier continuity-of-government bunker.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "greenbrier"
+    }
   },
   {
     "id": "view-greenbrier-sublevel9",
@@ -693,7 +836,10 @@
       "viewpoints"
     ],
     "note": "Explainer that labels which visuals are recreations. Cites a 1959 reply and a Cheyenne Mountain comparison photo.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "site": "greenbrier"
+    }
   },
   {
     "id": "view-nuclear-continuity",
@@ -717,7 +863,12 @@
       "viewpoints"
     ],
     "note": "Dramatized story of a 30-year reunion of nuclear-unit veterans, with flashbacks. Not evidence.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -104.52,
+      "lat": 33.39,
+      "place": "Roswell, NM"
+    }
   },
   {
     "id": "roswell-mediatime",
@@ -729,7 +880,12 @@
       "viewpoints"
     ],
     "note": "Synopsis describes a fictional investigator. Treat as dramatization, not record.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -104.52,
+      "lat": 33.39,
+      "place": "Roswell, NM"
+    }
   },
   {
     "id": "roswell-grapevine",
@@ -741,7 +897,12 @@
       "viewpoints"
     ],
     "note": "Episode that interviews witnesses about the 1947 incident. Check its claims against the records.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -104.52,
+      "lat": 33.39,
+      "place": "Roswell, NM"
+    }
   },
   {
     "id": "roswell-alien-encounters",
@@ -753,7 +914,12 @@
       "viewpoints"
     ],
     "note": "Presents testimony and footage as evidence of a crash. Unsourced in the snippet.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -104.52,
+      "lat": 33.39,
+      "place": "Roswell, NM"
+    }
   },
   {
     "id": "roswell-secrets-30-years",
@@ -765,7 +931,12 @@
       "viewpoints"
     ],
     "note": "Same storyline as the 2023 film. Labeled as entertainment.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -104.52,
+      "lat": 33.39,
+      "place": "Roswell, NM"
+    }
   },
   {
     "id": "roswell-exposed-cover-ups",
@@ -777,7 +948,12 @@
       "viewpoints"
     ],
     "note": "Claims cover-ups and confessions. Cites no sources in the snippet.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -104.52,
+      "lat": 33.39,
+      "place": "Roswell, NM"
+    }
   },
   {
     "id": "roswell-full-movie",
@@ -789,6 +965,11 @@
       "viewpoints"
     ],
     "note": "Feature film with the same title. Not evidence.",
-    "checked": "oEmbed 2026-12-22"
+    "checked": "oEmbed 2026-12-22",
+    "geo": {
+      "lon": -104.52,
+      "lat": 33.39,
+      "place": "Roswell, NM"
+    }
   }
 ]

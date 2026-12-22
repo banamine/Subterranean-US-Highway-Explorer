@@ -434,6 +434,9 @@
     .real-sites-group.real-hidden { display:none; }
     .real-site { cursor:pointer; outline:none; }
     .real-site .real-hit { fill:transparent; }
+    .video-pin { cursor:pointer; outline:none; }
+    .video-pin .video-hit { fill:transparent; }
+    .video-pin:hover > :not(.video-hit), .video-pin:focus-visible > :not(.video-hit) { filter: drop-shadow(0 0 4px #f472b6); }
     .real-site > :not(.real-hit) { transition: filter .15s, opacity .15s; }
     .real-site:hover > :not(.real-hit),
     .real-site:focus-visible > :not(.real-hit),
