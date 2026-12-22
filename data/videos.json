@@ -610,5 +610,101 @@
     ],
     "note": "Low-clearance tunnel entry. The source table used a different channel name.",
     "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "view-cooper-audiobook",
+    "title": "Majestic 12 and the Secret Government 🎧 By William Cooper. FULL Audiobook",
+    "channel": "Full Length Audiobooks",
+    "url": "https://www.youtube.com/watch?v=rCmV5eNx8WE",
+    "type": "Believer / proponent (audiobook)",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Audio reading of William Cooper's text. The uploader warns against treating it as a source of truth.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "view-lefrancois",
+    "title": "Majestic 12 #extraterrestre #roswell #majestic12 #complot #sociétéssecrètes #mj12 #ufologie",
+    "channel": "Marc Lefrançois",
+    "url": "https://www.youtube.com/watch?v=l6bo0btboys",
+    "type": "Creator / entertainment",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Narrative overview linking Cooper's death and followers' theories to MJ-12. Cites no sources.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "view-alien-autopsy-hoax",
+    "title": "The Alien Autopsy: An Elaborate Hoax",
+    "channel": "JB's Spooky Review",
+    "url": "https://www.youtube.com/watch?v=2Z524O2jVR8",
+    "type": "Skeptic / debunker",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Reviews the 1995 Fox special and calls the autopsy footage a hoax.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "view-dulce-podcast",
+    "title": "Secret Bases Area 51, Dulce Base, Underwater Base & Hart Family Mystery Crash - Podcast #14",
+    "channel": "Mile Higher",
+    "url": "https://www.youtube.com/watch?v=vvR3Eb4D5Ow",
+    "type": "Creator / entertainment (podcast)",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Two-hour podcast on claimed secret bases. Cites no sources.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "view-dulce-scifi",
+    "title": "Mystery Unveiled | Dulce Base: The New Illuminati | Full Sci-Fi Movie | Free Movie",
+    "channel": "V Movies",
+    "url": "https://www.youtube.com/watch?v=yXvGpSFV0WU",
+    "type": "Fiction (sci-fi film)",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Fictional film based on the Dulce legend. Not evidence.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "view-greenbrier-itshistory",
+    "title": "America's Secret Cold War Bunker Under a Luxury Resort",
+    "channel": "IT'S HISTORY",
+    "url": "https://www.youtube.com/watch?v=05FumMBQhlk",
+    "type": "Researcher / historian",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Historical overview of the Greenbrier continuity-of-government bunker.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "view-greenbrier-sublevel9",
+    "title": "They Said It Was a TV Repair Company. It Was a Bunker for Congress",
+    "channel": "Sublevel Nine",
+    "url": "https://www.youtube.com/watch?v=2mS40TajXPA",
+    "type": "Researcher / educational",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Explainer that labels which visuals are recreations. Cites a 1959 reply and a Cheyenne Mountain comparison photo.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "view-nuclear-continuity",
+    "title": "How the US Government is Preparing for a Nuclear Strike",
+    "channel": "Map Pack",
+    "url": "https://www.youtube.com/watch?v=g8V2u7YT02w",
+    "type": "Creator / entertainment",
+    "sites": [
+      "viewpoints"
+    ],
+    "note": "Explainer on Mount Weather, the Greenbrier, and Cheyenne Mountain. Cites no sources.",
+    "checked": "oEmbed 2026-12-22"
   }
 ]

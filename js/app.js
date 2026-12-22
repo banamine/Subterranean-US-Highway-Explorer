@@ -751,7 +751,8 @@ async function loadJSON(path) {
     function precedentsHtml() {
       return videoListHtml(VIDEOS.filter(v => v.sites.includes('tarp')), 'Precedent: Chicago Deep Tunnel (TARP)')
         + videoListHtml(VIDEOS.filter(v => v.sites.includes('tbm')), 'Tunnel boring machines and tunnel builds')
-        + videoListHtml(VIDEOS.filter(v => v.sites.includes('freight')), 'Underground freight and storage');
+        + videoListHtml(VIDEOS.filter(v => v.sites.includes('freight')), 'Underground freight and storage')
+        + videoListHtml(VIDEOS.filter(v => v.sites.includes('viewpoints')), 'Viewpoints: secret-government and Roswell claims (not established fact)');
     }
 
     // Five-pixel, stroke-only icons in the tier colour
