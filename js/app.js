@@ -1,4 +1,6 @@
 // Data files are fetched at startup. Serve the folder over http(s); file:// blocks fetch().
+import { CurtainVideoPlayer } from './video-player.js';
+
 async function loadJSON(path) {
   const r = await fetch(path);
   if (!r.ok) throw new Error('Could not load ' + path + ' (' + r.status + ')');
@@ -818,11 +820,17 @@ async function loadJSON(path) {
         <div class="real-source">Source: ${s.source}</div>`;
     }
 
+    let realPlayer = null;
+    function destroyRealPlayer() {
+      if (realPlayer) { realPlayer.destroy(); realPlayer = null; }
+    }
+
     function showRealPopup(siteId, pinned) {
       const s = findRealSite(siteId);
       const el = document.querySelector(`.stratum-layer.active-layer .real-site[data-site="${siteId}"]`);
       if (!s || !el) return;
       const pop = document.getElementById('realSitePopup');
+      destroyRealPlayer();
       pop.innerHTML = realPopupHtml(s);
       pop.classList.toggle('is-transient', !pinned);
       pop.hidden = false;
@@ -833,14 +841,27 @@ async function loadJSON(path) {
       if (play) play.addEventListener('click', e => { e.stopPropagation(); playRealClip(s); });
     }
 
-    // Replaces the placeholder with a lazy YouTube player (privacy-enhanced domain) for the clip only
+    // Replaces the still image with the curtain player, limited to the site's clip.
+    // Starts at clip.start, closes at clip.end. Falls back to the "Watch on YouTube" link.
     function playRealClip(s) {
       const box = document.querySelector('#realSitePopup .real-clip');
       if (!box || !s.clip) return;
-      box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}?start=${s.clip.start}&end=${s.clip.end}&rel=0" title="${s.name}: episode clip ${mmss(s.clip.start)} to ${mmss(s.clip.end)}" allow="accelerometer; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+      destroyRealPlayer();
+      box.classList.add('is-player');
+      realPlayer = new CurtainVideoPlayer(box, {
+        url: `https://www.youtube.com/watch?v=${VIDEO_ID}`,
+        startAt: s.clip.start,
+        endAt: s.clip.end,
+        onFailed: () => {
+          const link = document.querySelector('#realSitePopup .real-links a');
+          if (link) link.textContent = `Video unavailable here. Watch on YouTube at ${mmss(s.clip.start)}`;
+        },
+        onClose: () => { realPlayer = null; },
+      });
     }
 
     function hideRealPopup() {
+      destroyRealPlayer();
       const p = document.getElementById('realSitePopup');
       p.hidden = true;
       p.innerHTML = '';
