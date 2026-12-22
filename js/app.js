@@ -738,12 +738,18 @@ async function loadJSON(path) {
       return String(t).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
     }
     // Related videos for one site, from data/videos.json. Each link is checked before it is listed.
-    function relatedVideosHtml(siteId) {
-      const items = VIDEOS.filter(v => v.sites.includes(siteId));
+    function videoListHtml(items, label) {
       if (!items.length) return '';
-      return `<div class="real-related"><span class="real-related-label">Related videos</span>
+      return `<div class="real-related"><span class="real-related-label">${escHtml(label)}</span>
         <ul>${items.map(v => `<li><a href="${escHtml(v.url)}" target="_blank" rel="noopener">${escHtml(v.title)}</a>
           <span class="real-related-meta">${escHtml(v.channel)} · ${escHtml(v.type)}</span></li>`).join('')}</ul></div>`;
+    }
+    function relatedVideosHtml(siteId) {
+      return videoListHtml(VIDEOS.filter(v => v.sites.includes(siteId)), 'Related videos');
+    }
+    // Precedents: real deep-tunnel projects that the concept is compared against
+    function precedentsHtml() {
+      return videoListHtml(VIDEOS.filter(v => v.sites.includes('tarp')), 'Precedent: Chicago Deep Tunnel (TARP)');
     }
 
     // Five-pixel, stroke-only icons in the tier colour
@@ -784,6 +790,7 @@ async function loadJSON(path) {
           </button>
         </li>`).join('');
       list.querySelectorAll('button[data-site]').forEach(b => b.addEventListener('click', () => selectRealSite(b.dataset.site)));
+      list.insertAdjacentHTML('afterend', precedentsHtml());
       document.getElementById('realSitesToggle').addEventListener('change', e => setRealSites(e.target.checked));
     }
 

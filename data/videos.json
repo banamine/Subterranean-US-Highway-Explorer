@@ -5,7 +5,9 @@
     "channel": "TheGreenbrier",
     "url": "https://www.youtube.com/watch?v=kblFRqmdjbs",
     "type": "Official",
-    "sites": ["greenbrier"],
+    "sites": [
+      "greenbrier"
+    ],
     "note": "Resort channel; covers the hotel's history before the bunker. Existence and title checked; claims not checked.",
     "checked": "oEmbed 2026-12-22"
   },
@@ -15,7 +17,9 @@
     "channel": "Legendary Locations | Discovery UK",
     "url": "https://www.youtube.com/watch?v=rcSyg-1g33Q",
     "type": "Documentary",
-    "sites": ["greenbrier"],
+    "sites": [
+      "greenbrier"
+    ],
     "note": "Television segment on the bunker (Project Greek Island). Channel corrected from the source table, which named a different channel.",
     "checked": "oEmbed 2026-12-22"
   },
@@ -25,7 +29,9 @@
     "channel": "Ellie in Space",
     "url": "https://www.youtube.com/watch?v=Nf3uH3luqNg",
     "type": "Fan / Tour",
-    "sites": ["titan2"],
+    "sites": [
+      "titan2"
+    ],
     "note": "Creator tour at the Titan Missile Museum. Treat technical figures as secondary to museum sources.",
     "checked": "oEmbed 2026-12-22"
   },
@@ -35,7 +41,9 @@
     "channel": "atomcentral",
     "url": "https://www.youtube.com/watch?v=PTjPVPiG9jw",
     "type": "Archival",
-    "sites": ["nts"],
+    "sites": [
+      "nts"
+    ],
     "note": "Restored 1968 government film on underground testing. Reflects Cold War framing.",
     "checked": "oEmbed 2026-12-22"
   },
@@ -45,7 +53,9 @@
     "channel": "A/V Geeks 16mm Films",
     "url": "https://www.youtube.com/watch?v=gVU0lt_NNME",
     "type": "Archival",
-    "sites": ["nts"],
+    "sites": [
+      "nts"
+    ],
     "note": "1955 AEC film. Its public-safety claims are historical assurances, not established facts.",
     "checked": "oEmbed 2026-12-22"
   },
@@ -55,8 +65,238 @@
     "channel": "atomcentral",
     "url": "https://www.youtube.com/watch?v=Z7X7QNDi1mQ",
     "type": "Documentary",
-    "sites": ["nts"],
+    "sites": [
+      "nts"
+    ],
     "note": "Existence checked. The narrator named in the source table has not been verified.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tarp-mccook",
+    "title": "McCook Reservoir and TARP tunnel connection",
+    "channel": "Metropolitan Water Reclamation District",
+    "url": "https://www.youtube.com/watch?v=MaDcTcQ4_94",
+    "type": "Official",
+    "sites": [
+      "tarp"
+    ],
+    "note": "Agency footage of the 2015 rock blast that connected McCook Reservoir to a TARP tunnel.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tarp-virtual-tour",
+    "title": "MWRD Virtual Tour: Deep Tunnel, Wastewater Treatment, Green Infrastructure, Chicago Water History",
+    "channel": "Metropolitan Water Reclamation District",
+    "url": "https://www.youtube.com/watch?v=__yXMrBYek4",
+    "type": "Official",
+    "sites": [
+      "tarp"
+    ],
+    "note": "Agency virtual tour of the Deep Tunnel and Chicago water history.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tarp-wgn",
+    "title": "Chicago Scene at the McCook Reservoir (Part 1)",
+    "channel": "WGN News",
+    "url": "https://www.youtube.com/live/3wR9xDkVogM",
+    "type": "News",
+    "sites": [
+      "tarp"
+    ],
+    "note": "Local broadcast report on TARP and McCook Reservoir.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tarp-apwa",
+    "title": "\"The Deep Tunnel\" | Roving Reporter S4:E1",
+    "channel": "APWATV",
+    "url": "https://www.youtube.com/watch?v=gXQvC2VDAFE",
+    "type": "Documentary",
+    "sites": [
+      "tarp"
+    ],
+    "note": "Engineering association site visit to TARP.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "tarp-megastructures",
+    "title": "Exploring Chicago's Billion Dollar Labyrinth of Tunnels",
+    "channel": "Mega Structures",
+    "url": "https://www.youtube.com/watch?v=R97T53o5K7k",
+    "type": "Fan / Documentary",
+    "sites": [
+      "tarp"
+    ],
+    "note": "Explainer. Its size and depth figures are not checked against engineering sources.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "muscatatuck-ing",
+    "title": "Indiana National Guard - Muscatatuck Urban Training Center Capabilities",
+    "channel": "Indiana National Guard",
+    "url": "https://www.youtube.com/watch?v=1WgPGyk9lBs",
+    "type": "Official",
+    "sites": [
+      "muscatatuck"
+    ],
+    "note": "Official overview of the training center's capabilities.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "muscatatuck-disaster",
+    "title": "Muscatatuck Hosts Annual Disaster Response Military Exercise",
+    "channel": "WTIU & WFIU - Indiana Public Media",
+    "url": "https://www.youtube.com/watch?v=Oq3UhOq-LnM",
+    "type": "News",
+    "sites": [
+      "muscatatuck"
+    ],
+    "note": "Public media report on an annual disaster-response exercise.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "muscatatuck-unveiled",
+    "title": "Muscatatuck Unveiled Episode 01",
+    "channel": "The Working Writer Podcast",
+    "url": "https://www.youtube.com/watch?v=c96SP_pj7zE",
+    "type": "Fan / Documentary",
+    "sites": [
+      "muscatatuck"
+    ],
+    "note": "Independent video series on the training venues. The upload date comes from the source table.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "threerivers-waddell",
+    "title": "Project Spotlight - Lance Waddell, Chief Engineer on the 3RPORT Project",
+    "channel": "LaneConstructionCorp",
+    "url": "https://www.youtube.com/watch?v=r9bUrN7Xp9E",
+    "type": "Official (contractor)",
+    "sites": [
+      "threerivers"
+    ],
+    "note": "Contractor video with the chief engineer explaining the project.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "threerivers-foster",
+    "title": "2021/07/07: Journey to the bottom of Foster Park",
+    "channel": "AroundFortWayne",
+    "url": "https://www.youtube.com/watch?v=g_G8Ej9S32s",
+    "type": "News",
+    "sites": [
+      "threerivers"
+    ],
+    "note": "Local media tour down the Foster Park shaft to the tunnel boring machine. The source table gave a different channel name.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "nellis-redflag",
+    "title": "Red vs. Blue | 50 years of Red Flag",
+    "channel": "EAA",
+    "url": "https://www.youtube.com/watch?v=TTM2HNxVKMw",
+    "type": "News / Documentary",
+    "sites": [
+      "nellis"
+    ],
+    "note": "On-site coverage at Nellis AFB, April 2025.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "nellis-reupload",
+    "title": "Sights and Sounds of Red Flag 26.1 at Nellis Air Force Base, Nevada",
+    "channel": "Media Magik Entertainment",
+    "url": "https://www.youtube.com/watch?v=y5pNWjQYZUw",
+    "type": "Official footage (re-upload)",
+    "sites": [
+      "nellis"
+    ],
+    "note": "Re-upload by a third-party channel of USAF footage. Not a DVIDS or Air Force original.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "titan2-12news",
+    "title": "Touring the Titan Missile Museum",
+    "channel": "12 News",
+    "url": "https://www.youtube.com/watch?v=lJT0o_ymr1k",
+    "type": "News",
+    "sites": [
+      "titan2"
+    ],
+    "note": "Local TV report filmed at the museum.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "titan2-destinations",
+    "title": "What's Inside Nuclear Missile Launch Bunker? Titan ICBM Museum in Arizona",
+    "channel": "Destinations of History",
+    "url": "https://www.youtube.com/watch?v=pjoxjw5UhFM",
+    "type": "Fan / Tour",
+    "sites": [
+      "titan2"
+    ],
+    "note": "Creator tour. Check technical figures against museum sources.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "titan2-phoenix",
+    "title": "Would You Tour a Missile Site? Titan Missile Museum in Green Valley",
+    "channel": "Phoenix With Kids",
+    "url": "https://www.youtube.com/watch?v=reZZ-ii0108",
+    "type": "Fan / Tour",
+    "sites": [
+      "titan2"
+    ],
+    "note": "Visitor commentary.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "titan2-teenkids",
+    "title": "The Titan Missile Museum",
+    "channel": "Teen Kids News",
+    "url": "https://www.youtube.com/watch?v=q1jhZ85NY0E",
+    "type": "News / Educational",
+    "sites": [
+      "titan2"
+    ],
+    "note": "Simplified educational overview.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "titan2-private",
+    "title": "EP7 - Tour the Titan II - Part 2",
+    "channel": "GT's Titan Ranch",
+    "url": "https://www.youtube.com/watch?v=nHd5RTDi3IA",
+    "type": "Fan",
+    "sites": [
+      "titan2"
+    ],
+    "note": "Privately owned Titan II restoration, not the Sahuarita museum.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "area51-natgeo",
+    "title": "Experts Reveal What Really Happened (Full Episode) | Area 51: The CIA's Secret",
+    "channel": "National Geographic",
+    "url": "https://www.youtube.com/watch?v=kVpJ6BwG8zg",
+    "type": "Documentary",
+    "sites": [
+      "area51"
+    ],
+    "note": "Television documentary. Check its claims against declassified CIA records.",
+    "checked": "oEmbed 2026-12-22"
+  },
+  {
+    "id": "area51-polish",
+    "title": "Strefa 51: co ujawniły odtajnione dokumenty?",
+    "channel": "doktor z tiktoka",
+    "url": "https://www.youtube.com/watch?v=3qyaWAoJM1A",
+    "type": "Speculative / Explainer",
+    "sites": [
+      "area51"
+    ],
+    "note": "Polish-language explainer (the source table gave an English title). Covers unsourced Bob Lazar claims alongside declassified records.",
     "checked": "oEmbed 2026-12-22"
   }
 ]
